@@ -1,0 +1,4 @@
+x=(input("number a:"))
+y=(input("number b:"))
+z=int(x)+int(y)
+print(f'sum is {z}')
